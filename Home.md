@@ -1,23 +1,7 @@
-## Objetivos
-- **Desarrollar una interfaz de consola** para que los usuarios puedan interactuar con la calculadora.
-- Implementar operaciones matemáticas básicas:
-  - Suma
-  - Resta
-  - Multiplicación
-  - División
-- Asegurar la correcta gestión de errores (como división por cero).
-- Mantener el código claro, modular y fácil de entender, facilitando futuras expansiones o modificaciones.
+## Descripción
 
-## Características del Proyecto
-- **Lenguaje de Programación:** Python
-- **Interfaz:** Consola de línea de comandos
-- **Operaciones Soportadas:**
-  - Aritmética básica: Suma, resta, multiplicación, división
-  - Salida clara para cada operación realizada
-- **Manejo de errores:** Gestión de excepciones para evitar errores comunes como la división por cero.
+**BasicTkinterCalculator** es una calculadora básica desarrollada en Python utilizando la biblioteca Tkinter para la interfaz gráfica de usuario. La calculadora permite realizar operaciones matemáticas básicas como suma, resta, multiplicación y división.
 
-## Estructura del Proyecto
-El proyecto está organizado de la siguiente manera:
-- **calculadora.py:** Contiene el código principal de la calculadora.
-- **README.md:** Instrucciones sobre cómo usar el proyecto.
-- **tests.py:** Casos de prueba para asegurar que las operaciones se ejecuten correctamente.
+## Propósito
+
+El propósito de este proyecto es proporcionar una herramienta simple y accesible para realizar cálculos matemáticos esenciales. Está diseñado para ser una aplicación educativa que ayuda a aprender y experimentar con la biblioteca Tkinter de Python, así como para quienes necesitan una calculadora funcional sin complicaciones adicionales.
