@@ -2,8 +2,11 @@
 BasicTkinterCalculator es una calculadora básica desarrollada en Python utilizando la biblioteca Tkinter para la interfaz gráfica de usuario. Permite realizar operaciones matemáticas básicas como:
 
 -Suma
+
 -Resta
+
 -Multiplicación
+
 -División
 
 Además, también incluye una versión web de la calculadora creada con Flask.
