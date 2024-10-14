@@ -27,5 +27,4 @@ Para más detalles sobre el uso, consulta el [Manual del Usuario](Manual-del-Usu
 
 Si intentas dividir un número entre 0, la calculadora mostrará un mensaje de error:
 
-```bash
-Error: No se puede dividir por cero.
+> Error: No se puede dividir por cero.
