@@ -16,3 +16,4 @@ Para la entrega continua (CD), se genera un archivo ejecutable para que los usua
 ## Cómo Funciona el CD Workflow
 Se empaqueta la calculadora como un archivo ejecutable.
 Los usuarios pueden descargar este ejecutable y utilizarlo directamente, sin configurar el entorno de desarrollo.
+Tambien esta el desploy web hecho en vercel
